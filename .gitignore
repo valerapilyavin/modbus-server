@@ -1,0 +1,7 @@
+#
+exampleNUCLEOL476RG/Debug/*
+exampleNUCLEOL476RG/Release/*
+!exampleNUCLEOL476RG/Debug/exampleL476RG.hex
+!exampleNUCLEOL476RG/Debug/exampleL476RG.bin
+!exampleNUCLEOL476RG/Release/exampleL476RG.hex
+!exampleNUCLEOL476RG/Release/exampleL476RG.bin
